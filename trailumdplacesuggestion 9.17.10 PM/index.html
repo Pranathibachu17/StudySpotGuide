@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>UMD Study Spots · Terp Picks</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-noise" aria-hidden="true"></div>
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">★</span>
+        <div>
+          <p class="brand-kicker">University of Maryland, College Park</p>
+          <h1>Terp Study Spot Guide</h1>
+        </div>
+      </div>
+      <p class="lead">
+        Tell us how you study—we’ll match you to <strong>real</strong> campus spots,
+        practical tips, and resources when you need them.
+      </p>
+    </header>
+
+    <main class="layout">
+      <section class="panel prefs" aria-labelledby="prefs-heading">
+        <h2 id="prefs-heading">What sounds like your session?</h2>
+        <p class="hint">Pick anything that fits. No wrong answers—we’ll blend it together.</p>
+
+        <fieldset class="fieldset">
+          <legend>Energy & noise</legend>
+          <label class="chip"><input type="checkbox" name="need" value="quiet" /> Pin-drop quiet / deep focus</label>
+          <label class="chip"><input type="checkbox" name="need" value="social" /> Comfy chatter &amp; groups</label>
+          <label class="chip"><input type="checkbox" name="need" value="solo" /> Solo, but not lonely-quiet</label>
+        </fieldset>
+
+        <fieldset class="fieldset">
+          <legend>Logistics</legend>
+          <label class="chip"><input type="checkbox" name="need" value="food" /> Food &amp; coffee nearby</label>
+          <label class="chip"><input type="checkbox" name="need" value="outdoor" /> Outdoor break-friendly</label>
+          <label class="chip"><input type="checkbox" name="need" value="stem" /> STEM-heavy day</label>
+          <label class="chip"><input type="checkbox" name="need" value="arts" /> Arts / performances</label>
+          <label class="chip"><input type="checkbox" name="need" value="design" /> Big tables / design work</label>
+          <label class="chip"><input type="checkbox" name="need" value="accessibility" /> Accessibility matters to me today</label>
+        </fieldset>
+
+        <fieldset class="fieldset">
+          <legend>Unreasonable request? Tell us—we’ll reroute kindly.</legend>
+          <label class="chip"><input type="checkbox" name="flag" value="hidden" /> I want somewhere no one finds me</label>
+          <label class="chip"><input type="checkbox" name="flag" value="marathon" /> I’m aiming for unrealistic non-stop grind</label>
+        </fieldset>
+
+        <button type="button" class="btn primary" id="btn-recommend">Get my picks</button>
+        <button type="button" class="btn ghost" id="btn-sample">Surprise me (defaults)</button>
+      </section>
+
+      <section class="panel results" aria-live="polite" aria-labelledby="results-heading">
+        <h2 id="results-heading">Your matches</h2>
+        <p class="muted" id="results-placeholder">
+          Your 3–4 recommendations will appear here with tips tailored to what you picked.
+        </p>
+        <div id="results-cards" class="cards" hidden></div>
+
+        <aside class="resources">
+          <h3>Campus contacts</h3>
+          <ul>
+            <li>
+              <strong>Accessibility &amp; Disability Services (ADS)</strong> —
+              <a href="https://ads.umd.edu" target="_blank" rel="noopener noreferrer">ads.umd.edu</a>
+              accommodations, accessibility, mental health resources
+            </li>
+            <li>
+              <strong>McKeldin Tech Desk</strong> — 2nd floor McKeldin for tech &amp; accessibility help
+            </li>
+          </ul>
+          <p class="muted subtle">
+            Dining nearby: South Campus / Yahentamitsi / 251 North Dining · Stamp Food Court · Maryland Dairy · Starbucks · Panera · Chick-fil-A
+          </p>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Unofficial campus helper — spots are real; hours and policies vary by semester. Check Libraries &amp; building hours.</p>
+    </footer>
+
+    <script src="spots.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
